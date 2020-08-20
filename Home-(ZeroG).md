@@ -1,4 +1,4 @@
-### Zero G
+#Zero G
 
 Aqui você vai encontrar informações sobre o ZeroG
 
